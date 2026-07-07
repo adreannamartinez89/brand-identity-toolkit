@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solstice Coffee Co. — Brand Identity System</title>
+    <meta
+      name="description"
+      content="A brand identity case study: logo system, color palette, typography, and usage guidelines for Solstice Coffee Co."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-label">Brand Identity System — Case Study</span>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle background">
+          Toggle background
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div id="logo-primary" class="logo-slot logo-slot--xl"></div>
+        <h1>Solstice Coffee Co.</h1>
+        <p class="hero-tagline">Small-batch coffee, roasted at first light.</p>
+      </section>
+
+      <section class="section">
+        <h2>Brand overview</h2>
+        <p class="lede">
+          Solstice Coffee Co. is a fictional specialty roaster used here as a self-directed case
+          study. The brief: a warm, editorial identity that feels hand-crafted rather than
+          corporate — evoking sunrise light, roasted beans, and slow mornings — while staying
+          simple enough to scale from a cup sleeve to a storefront sign.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Logo system</h2>
+        <div class="logo-grid">
+          <div class="logo-card">
+            <div id="logo-lockup-light" class="logo-slot logo-slot--card logo-slot--light"></div>
+            <p class="caption">Primary lockup — on light</p>
+          </div>
+          <div class="logo-card">
+            <div id="logo-lockup-dark" class="logo-slot logo-slot--card logo-slot--dark"></div>
+            <p class="caption">Primary lockup — on dark</p>
+          </div>
+          <div class="logo-card">
+            <div id="logo-mark" class="logo-slot logo-slot--card logo-slot--light"></div>
+            <p class="caption">Mark only — social avatars, favicons</p>
+          </div>
+          <div class="logo-card">
+            <div id="logo-wordmark" class="logo-slot logo-slot--card logo-slot--light"></div>
+            <p class="caption">Wordmark only — narrow layouts</p>
+          </div>
+        </div>
+
+        <div class="guideline-grid">
+          <div class="guideline">
+            <h3>Clear space</h3>
+            <p>
+              Keep a minimum margin equal to the height of the sun mark on all sides. Never let
+              text, photography, or other logos enter this zone.
+            </p>
+          </div>
+          <div class="guideline">
+            <h3>Minimum size</h3>
+            <p>
+              Full lockup: 120px wide minimum for digital, 1 inch for print. Below that, switch to
+              the mark-only version.
+            </p>
+          </div>
+          <div class="guideline do-dont">
+            <h3>Don't</h3>
+            <ul>
+              <li>Rotate or skew the mark</li>
+              <li>Recolor outside the approved palette</li>
+              <li>Add drop shadows or outlines</li>
+              <li>Stretch the lockup non-proportionally</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Color palette</h2>
+        <div class="swatch-grid" id="swatch-grid"></div>
+      </section>
+
+      <section class="section">
+        <h2>Typography</h2>
+        <div class="type-specimen">
+          <p class="type-label">Display / Headings — Fraunces</p>
+          <p class="type-sample type-display">Roasted at first light</p>
+        </div>
+        <div class="type-specimen">
+          <p class="type-label">Body / UI — Inter</p>
+          <p class="type-sample type-body">
+            The quick brown fox jumps over the lazy dog. 0123456789 — used for labels, body copy,
+            and packaging fine print.
+          </p>
+        </div>
+        <div class="type-scale">
+          <div class="scale-row"><span class="scale-label">H1 / 48px</span><span class="scale-sample" style="font-size: 48px">Solstice</span></div>
+          <div class="scale-row"><span class="scale-label">H2 / 32px</span><span class="scale-sample" style="font-size: 32px">Solstice</span></div>
+          <div class="scale-row"><span class="scale-label">H3 / 22px</span><span class="scale-sample" style="font-size: 22px">Solstice</span></div>
+          <div class="scale-row"><span class="scale-label">Body / 16px</span><span class="scale-sample" style="font-size: 16px; font-family: 'Inter', sans-serif">Solstice</span></div>
+          <div class="scale-row"><span class="scale-label">Caption / 13px</span><span class="scale-sample" style="font-size: 13px; font-family: 'Inter', sans-serif">Solstice</span></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Applications</h2>
+        <div class="app-grid">
+          <div class="app-card cup-sleeve">
+            <div class="cup-sleeve-mark"></div>
+            <span>Cup sleeve</span>
+          </div>
+          <div class="app-card business-card">
+            <div class="business-card-inner">
+              <div class="business-card-mark"></div>
+              <div class="business-card-text">
+                <strong>Adreanna Martinez</strong>
+                <span>Brand &amp; Product Design</span>
+              </div>
+            </div>
+          </div>
+          <div class="app-card social-post">
+            <div class="social-post-inner">
+              <div id="logo-social" class="logo-slot"></div>
+              <p>Now pulling shots at the Broadway location ☀️</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Case study by Adreanna Martinez — part of a
+        <a href="https://adreannamartinez89.github.io">portfolio</a> of design + engineering work.
+      </p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
